@@ -1,0 +1,39 @@
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+  }
+  
+  .form-box input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    outline: none;
+  }
+  
+  .form-box input:focus {
+    border: 1px solid #22c55e;
+    box-shadow: 0 0 6px rgba(34, 197, 94, 0.5);
+  }
+  
+  .form-box button {
+    margin-top: 10px;
+  }
+
+.contato-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+  }
+  
+  .contato-box {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(15px);
+  }

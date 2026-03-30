@@ -1,0 +1,41 @@
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+  }
+  
+  .home-box {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+  
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3); /* 👈 borda suave */
+  }
+  
+  .home-box h1 {
+    margin-bottom: 20px;
+  }
+  
+  .home-box input {
+    width: 80%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+  
+    border: 1px solid rgba(15, 14, 14, 0.452); /* borda */
+    background: rgba(226, 226, 226, 0.281); /* leve transparência */
+    color: #0e0e0e;
+  
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .home-box button {
+    width: 80%;
+    margin-top: 10px;
+  }

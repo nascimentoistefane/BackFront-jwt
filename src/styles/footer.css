@@ -1,0 +1,29 @@
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+  
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+  
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .socials {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+  }
+  
+  .socials a {
+    color: #fff;
+    transition: 0.3s;
+  }
+  
+  .socials a:hover {
+    color: #22c55e;
+  }
+  
